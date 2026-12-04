@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" role="img" aria-labelledby="title">
+  <title id="title">Avatar Aris Ahmad</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d0bcff"/>
+      <stop offset="1" stop-color="#6750a4"/>
+    </linearGradient>
+  </defs>
+  <rect width="112" height="112" rx="56" fill="url(#bg)"/>
+  <circle cx="56" cy="56" r="43" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="1.5"/>
+  <path d="M28 82 51 30h10l23 52H72l-5-12H45l-5 12H28Zm21-22h14l-7-17-7 17Z" fill="#fff"/>
+  <circle cx="87" cy="25" r="5" fill="#eaddff"/>
+</svg>
